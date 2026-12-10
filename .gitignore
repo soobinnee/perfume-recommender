@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# 환경 변수와 API 키
+.env
+.env.*
+!.env.example
+
+# Python / Django
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.pytest_cache/
+
+# Vue
+node_modules/
+dist/
